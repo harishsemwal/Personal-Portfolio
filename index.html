@@ -4,954 +4,319 @@
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Harish Semwal PortFolio</title>
+  <meta name="description" content="Harish Semwal — Computer Science Engineer, developer, and problem solver." />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Harish Semwal | Portfolio</title>
 
-
-  <!--            
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css" />
-
-  <!--
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/jpg" href="./assets/images/harish.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <link rel="icon" type="image/png" href="./assets/images/logo.ico" />
 </head>
 
-<body id="color">
-  <!--
-    - #MAIN
-  -->
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-  <main>
-    <!--
-      - #SIDEBAR
-    -->
-
+  <main class="portfolio-shell">
     <aside class="sidebar" data-sidebar>
-      <div class="sidebar-info">
+      <div class="profile">
         <figure class="avatar-box">
-          <img src="./assets/images/harish.png" alt="Harish Prasad Semwal" class="avatar" />
+          <img src="./assets/images/HarishSemwal-profile.jpg" alt="Harish Prasad Semwal" />
+          <span class="profile-status" aria-label="Available for opportunities"></span>
         </figure>
 
-        <div class="info-content">
-          <h1 class="name" title="Harish Prasad Semwal">Harish Semwal</h1>
-
-          <p class="title">Student</p>
+        <div>
+          <p class="eyebrow">Portfolio</p>
+          <h1>Harish Semwal</h1>
+          <p class="role">Software Engineer</p>
         </div>
 
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
+        <button class="sidebar-toggle" type="button" aria-label="Toggle contact details" aria-expanded="false" data-sidebar-btn>
+          <ion-icon name="chevron-down-outline"></ion-icon>
         </button>
       </div>
 
-      <div class="sidebar-info_more">
-        <div class="separator"></div>
+      <div class="sidebar-details">
+        <div class="divider"></div>
 
-        <ul class="contacts-list">
+        <ul class="contact-list">
           <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:harishsemwal581@gmail.com" class="contact-link">harishsemwal581@</a>
+            <div class="contact-icon"><ion-icon name="mail-outline"></ion-icon></div>
+            <div>
+              <p>Email</p>
+              <a href="mailto:harishsemwal581@gmail.com">harishsemwal581@gmail.com</a>
             </div>
           </li>
-
           <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+917895551828" class="contact-link">+917895551828</a>
+            <div class="contact-icon"><ion-icon name="call-outline"></ion-icon></div>
+            <div>
+              <p>Phone</p>
+              <span>+91789555XXXX</span>
             </div>
           </li>
-
           <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Date of Birth</p>
-
-              <time datetime="2004-01-10">January 10, 2004</time>
-            </div>
-          </li>
-
-          <li class="contact-item">
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Dehradun, Uttarakhand</address>
+            <div class="contact-icon"><ion-icon name="location-outline"></ion-icon></div>
+            <div>
+              <p>Location</p>
+              <address>Mumbai, Maharashtra, India</address>
             </div>
           </li>
         </ul>
 
-        <div class="separator"></div>
+        <div class="divider"></div>
 
-        <ul class="social-list">
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/harish-semwal-00242120b/" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://github.com/Harishsemwal" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.youtube.com/@GlobalWander360" class="social-link">
-              <ion-icon name="logo-youtube"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://leetcode.com/harishsemwal/" class="social-link">
-              <ion-icon name="add-circle-sharp"></ion-icon>
-            </a>
-          </li>
+        <ul class="social-list" aria-label="Social profiles">
+          <li><a href="https://www.linkedin.com/in/harish-semwal-00242120b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+          <li><a href="https://github.com/Harishsemwal" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><ion-icon name="logo-github"></ion-icon></a></li>
+          <li><a href="https://hpsemwal.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Portfolio"><ion-icon name="globe-outline"></ion-icon></a></li>
+          <li><a href="https://leetcode.com/u/harishsemwal/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><ion-icon name="code-slash-outline"></ion-icon></a></li>
         </ul>
       </div>
     </aside>
 
-    <!--
-      - #main-content
-    -->
-
     <div class="main-content">
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-        <ul class="navbar-list">
-          <li class="navbar-item">
-            <button class="navbar-link active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Projects</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Certifications</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-        </ul>
+      <nav class="navbar" aria-label="Primary navigation">
+        <button class="nav-link active" type="button" data-nav-link data-page="about">About</button>
+        <button class="nav-link" type="button" data-nav-link data-page="resume">Resume</button>
+        <button class="nav-link" type="button" data-nav-link data-page="projects">Projects</button>
+        <button class="nav-link" type="button" data-nav-link data-page="certifications">Certificates</button>
+        <button class="nav-link" type="button" data-nav-link data-page="contact">Contact</button>
       </nav>
 
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about active" data-page="about">
-        <header>
-          <h2 class="h2 article-title">About me</h2>
+      <article class="page active" data-page="about">
+        <header class="page-header">
+          <p class="eyebrow">Welcome</p>
+          <h2>About Me</h2>
         </header>
 
-        <section class="about-text">
-          <p>
-            I am a Computer Science Engineering Student From Dehradun,
-            Uttarakhand India.
-          </p>
-
-          <p>
-            I love to work on latest technologies and learn new things. This
-            has helped me to gain knowledge in various fields like Machine
-            Learning, Web Development, DevOps, etc.
-          </p>
+        <section class="intro">
+          <p>I am a Software Engineer at BNP Paribas, working on Conserto, an enterprise Trade Finance Management platform used by banking operations teams across multiple jurisdictions.</p>
+          <p>I build full-stack and backend solutions using Java, Spring Boot, Angular, REST APIs, and microservices. I enjoy solving complex engineering problems and improving application reliability, performance, and developer efficiency.</p>
         </section>
 
-        <!--
-          - service
-        -->
-
-        <section class="service">
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40" />
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">DSA</h4>
-
-                <p class="service-item-text">
-                  Solving Complex Data Structure and Algorithm Problems.
-                  Solved 750+ DSA problems.
-                </p>
-              </div>
+        <section>
+          <div class="section-heading">
+            <p class="eyebrow">Expertise</p>
+            <h3>What I’m Doing</h3>
+          </div>
+          <ul class="expertise-grid">
+            <li class="expertise-card">
+              <div class="expertise-icon"><img src="./assets/images/icon-design.svg" alt="" /></div>
+              <div><h4>Data Structures &amp; Algorithms</h4><p>Solving 1,000+ problems across LeetCode, Codeforces, and GeeksforGeeks, strengthening algorithms, data structures, and efficient problem-solving through regular practice.</p></div>
             </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40" />
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web Development</h4>
-
-                <p class="service-item-text">
-                  Learning and Implementing new technologies in web
-                  development.
-                </p>
-              </div>
+            <li class="expertise-card">
+              <div class="expertise-icon"><img src="./assets/images/icon-dev.svg" alt="" /></div>
+              <div><h4>Spring Boot Development</h4><p>Building an inventory project with Spring Boot, REST APIs, and persistence, while strengthening practical knowledge of the framework.</p></div>
             </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icons8-robot.svg" alt="mobile app icon" width="40" />
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Machine Learning</h4>
-
-                <p class="service-item-text">
-                  Learning and Implementing new technologies in Machine
-                  Learning.
-                </p>
-              </div>
+            <li class="expertise-card">
+              <div class="expertise-icon"><img src="./assets/images/icon-dev.svg" alt="" /></div>
+              <div><h4>Web Development</h4><p>Building responsive web applications with JavaScript and React, focusing on interfaces, reusable components, and consistent experiences across devices.</p></div>
             </li>
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/header-devops.svg" alt="DevOps icon" width="40" />
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">DevOps</h4>
-
-                <p class="service-item-text">
-                  learning and implementing new DevOps technologies to optimize software delivery.
-                </p>
-              </div>
+            <li class="expertise-card">
+              <div class="expertise-icon"><img src="./assets/images/icons8-robot.svg" alt="" /></div>
+              <div><h4>Machine Learning</h4><p>Exploring machine learning through data projects, building predictive models, evaluating results, and applying core techniques to practical problems.</p></div>
             </li>
-
-          </ul>
-        </section>
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/scroll.png" alt="Friend" width="60" style="opacity: 0.8;"
-                    data-testimonials-avatar />
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>
-                  A friend
-                </h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>Harish is a very passionate and helpful person.</p>
-                </div>
-              </div>
+            <li class="expertise-card">
+              <div class="expertise-icon"><img src="./assets/images/icons8-robot.svg" alt="" /></div>
+              <div><h4>Artificial Intelligence</h4><p>Exploring artificial intelligence, including generative AI, and applying it to automate testing, support research, and improve developer workflows.</p></div>
             </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/scroll.png" alt="Jessica miller" width="60" style="opacity: 0.8;"
-                    data-testimonials-avatar />
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>
-                  Another Friend
-                </h4>
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    He is a very proficient in coding and has a good grasp on topics like DSA, Web Development, DevOps,
-                    etc.
-                  </p>
-                </div>
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/scroll.png" alt="Emily evans" width="60" style="opacity: 0.8;"
-                    data-testimonials-avatar />
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>
-                  Another Friend
-                </h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Harish is a fine gentleman and a very good friend..
-                  </p>
-                </div>
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/scroll.png" alt="Henry william" width="60" style="opacity: 0.8;"
-                    data-testimonials-avatar />
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>
-                  Another Friend
-                </h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Harish is a great problem solver and leads the group very well.
-                  </p>
-                </div>
-              </div>
+            <li class="expertise-card">
+              <div class="expertise-icon"><img src="./assets/images/header-devops.svg" alt="" /></div>
+              <div><h4>DevOps</h4><p>Learning DevOps practices, exploring CI/CD and cloud technologies, and understanding how automation supports reliable software delivery and collaboration.</p></div>
             </li>
           </ul>
         </section>
 
-        <!--
-          - testimonials modal
-        -->
+        <section class="stats" aria-label="Portfolio highlights">
+          <div><strong>1000+</strong><span>DSA Problems</span></div>
+          <div><strong>85.6%</strong><span>B.Tech Score</span></div>
+          <div><strong>10+</strong><span>Projects Created</span></div>
+          <div><strong>6</strong><span>Certificates</span></div>
+        </section>
 
-        <div class="modal-container" data-modal-container>
-          <div class="overlay" data-overlay></div>
+        <section class="online-profiles">
+          <div class="section-heading">
+            <p class="eyebrow">Connect &amp; Explore</p>
+            <h3>Find Me Online</h3>
+          </div>
+          <div class="profile-links">
+            <a href="https://leetcode.com/u/harishsemwal/" target="_blank" rel="noopener noreferrer"><ion-icon name="code-slash-outline"></ion-icon><span>LeetCode</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://www.linkedin.com/in/harish-semwal-00242120b/" target="_blank" rel="noopener noreferrer"><ion-icon name="logo-linkedin"></ion-icon><span>LinkedIn</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://github.com/Harishsemwal" target="_blank" rel="noopener noreferrer"><ion-icon name="logo-github"></ion-icon><span>GitHub</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://www.geeksforgeeks.org/profile/harishsemwal581" target="_blank" rel="noopener noreferrer"><ion-icon name="code-outline"></ion-icon><span>GeeksforGeeks</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://www.youtube.com/@harishsemwalofficial/videos" target="_blank" rel="noopener noreferrer"><ion-icon name="logo-youtube"></ion-icon><span>YouTube</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://x.com/Harishsemwal012" target="_blank" rel="noopener noreferrer"><ion-icon name="logo-twitter"></ion-icon><span>X (Twitter)</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://www.instagram.com/harishsemwal1/" target="_blank" rel="noopener noreferrer"><ion-icon name="logo-instagram"></ion-icon><span>Instagram</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://www.naukri.com/code360/profile/b3596a9f-0447-4702-8522-1c93d6310e61" target="_blank" rel="noopener noreferrer"><ion-icon name="terminal-outline"></ion-icon><span>Naukri Code360</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://www.hackerearth.com/@Harishsemwal2004/" target="_blank" rel="noopener noreferrer"><ion-icon name="hardware-chip-outline"></ion-icon><span>HackerEarth</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://www.codechef.com/users/harishsemwal15" target="_blank" rel="noopener noreferrer"><ion-icon name="restaurant-outline"></ion-icon><span>CodeChef</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+            <a href="https://www.hackerrank.com/profile/harishsemwal581" target="_blank" rel="noopener noreferrer"><ion-icon name="stats-chart-outline"></ion-icon><span>HackerRank</span><ion-icon class="profile-link-arrow" name="arrow-up-right-outline"></ion-icon></a>
+          </div>
+        </section>
+      </article>
 
-          <section class="testimonials-modal">
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
+      <article class="page" data-page="resume">
+        <header class="page-header">
+          <p class="eyebrow">Journey</p>
+          <h2>Resume</h2>
+        </header>
 
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/scroll.png" alt="Friend" width="60" data-modal-img data-testimonials-avatar />
-              </figure>
+        <section class="resume-section">
+          <div class="section-heading"><p class="eyebrow">Professional</p><h3>Experience</h3></div>
+          <div class="timeline">
+            <article class="timeline-card">
+              <span class="timeline-date">August 2025 — Present</span>
+              <h4>Software Engineer</h4>
+              <p class="timeline-place">BNP Paribas · Mumbai, Maharashtra</p>
+              <p>Working as a full-stack developer on Conserto, an enterprise Trade Finance Management application. Developed 25+ REST APIs, bulk event workflows, role-based dynamic controls, service upgrades, database performance improvements, and AI-assisted test automation.</p>
+            </article>
+            <article class="timeline-card">
+              <span class="timeline-date">February 2025 — August 2025</span>
+              <h4>Trainee Software Engineer</h4>
+              <p class="timeline-place">BNP Paribas ISPL · Mumbai, Maharashtra</p>
+              <p>Implemented business enhancements across microservices, investigated application defects, supported functional testing, deployments, and environment validation.</p>
+            </article>
+          </div>
+        </section>
 
-              <img src="./assets/images/icon-quote.svg" alt="quote icon" />
-            </div>
+        <section class="resume-section">
+          <div class="section-heading"><p class="eyebrow">Academic</p><h3>Education</h3></div>
+          <div class="timeline">
+            <article class="timeline-card">
+              <span class="timeline-date">2021 — 2025</span>
+              <h4>B.Tech in Computer Science &amp; Engineering</h4>
+              <p class="timeline-place">Graphic Era Hill University, Dehradun</p>
+              <p>Score: 85.6%</p>
+            </article>
+          </div>
+        </section>
 
-            <div class="modal-content">
-              <h4 class="h3 modal-title" data-modal-title>Friend</h4>
-
-              <time datetime="2023-06-15">15 June, 2023</time>
-
-              <div data-modal-text>
-                <p>
-                  Harish is a very passionate and helpful person.
-                </p>
+        <section class="resume-section">
+          <div class="section-heading"><p class="eyebrow">Highlights</p><h3>Achievements</h3></div>
+          <div class="timeline">
+            <article class="timeline-card coding-highlight">
+              <span class="timeline-date">Competitive Programming</span>
+              <p class="coding-description">Active competitive programmer across LeetCode, Codeforces, and GeeksforGeeks, focused on algorithms, data structures, and efficient problem-solving.</p>
+              <div class="coding-stats">
+                <div><strong>1000+</strong><span>Problems solved</span></div>
+                <div><strong>1693+</strong><span>LeetCode rating</span></div>
               </div>
-            </div>
-          </section>
+            </article>
+            <article class="timeline-card">
+              <span class="timeline-date">Hackathon</span>
+              <h4>Top 3 Hackathon Team &amp; INNOVERSITE Mumbai Round</h4>
+              <p>Placed among the top three teams in a 24-hour hackathon and earned a place in the Mumbai round of BNP Paribas INNOVERSITE, competing among 36,000+ candidates.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="resume-section">
+          <div class="section-heading"><p class="eyebrow">Capabilities</p><h3>Skills</h3></div>
+          <div class="skills-grid">
+            <div class="skill-card"><div><span>Java &amp; Spring Boot</span><strong>Advanced</strong></div><div class="progress"><span style="--progress:88%"></span></div></div>
+            <div class="skill-card"><div><span>REST APIs &amp; Microservices</span><strong>Advanced</strong></div><div class="progress"><span style="--progress:85%"></span></div></div>
+            <div class="skill-card"><div><span>Angular &amp; JavaScript</span><strong>Proficient</strong></div><div class="progress"><span style="--progress:78%"></span></div></div>
+            <div class="skill-card"><div><span>SQL &amp; Databases</span><strong>Advanced</strong></div><div class="progress"><span style="--progress:82%"></span></div></div>
+            <div class="skill-card"><div><span>Docker &amp; CI/CD</span><strong>Proficient</strong></div><div class="progress"><span style="--progress:72%"></span></div></div>
+            <div class="skill-card"><div><span>DSA &amp; Problem Solving</span><strong>Advanced</strong></div><div class="progress"><span style="--progress:90%"></span></div></div>
+          </div>
+        </section>
+
+        <a class="primary-button" href="https://drive.google.com/file/d/1CFszhVEhGJ2rzrvu3_t2umzezLqmd5-C/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <ion-icon name="download-outline"></ion-icon> Download Resume
+        </a>
+      </article>
+
+      <article class="page" data-page="projects">
+        <header class="page-header">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Projects</h2>
+        </header>
+
+        <div class="filter-bar" aria-label="Project filters">
+          <button class="filter-button active" type="button" data-filter-btn data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter-btn data-filter="web development">Web</button>
+          <button class="filter-button" type="button" data-filter-btn data-filter="machine learning">Machine Learning</button>
+          <button class="filter-button" type="button" data-filter-btn data-filter="desktop application">Desktop</button>
+        </div>
+
+        <div class="project-grid">
+          <a class="project-card" href="https://github.com/Harishsemwal/Inventory-Management-System" target="_blank" rel="noopener noreferrer" data-filter-item data-category="web development">
+            <figure><img src="./assets/images/inventory-warehouse-platform.png" alt="Inventory and warehouse operations platform" loading="lazy" /><span><ion-icon name="arrow-up-right-outline"></ion-icon></span></figure>
+            <div><p>Java · Spring Boot · Angular · JPA · Liquibase</p><h3>Inventory &amp; Warehouse Operations Platform</h3><span>Centralized inventory platform supporting goods registration, warehouse allocation, category management, stock tracking, role-based approvals, searchable records, pagination, and Excel reports.</span></div>
+          </a>
+          <a class="project-card" href="https://github.com/Harishsemwal/Stock-Price-Movement-Prediction" target="_blank" rel="noopener noreferrer" data-filter-item data-category="machine learning">
+            <figure><img src="./assets/images/stock-price-prediction.jpg" alt="Stock price movement project" loading="lazy" /><span><ion-icon name="arrow-up-right-outline"></ion-icon></span></figure>
+            <div><p>Machine Learning</p><h3>Stock Price Movement Prediction</h3><span>Analyzes historical market data to identify patterns and predict stock price movement using machine-learning techniques for practical financial trend analysis.</span></div>
+          </a>
+          <a class="project-card" href="https://github.com/Harishsemwal/Loan-Approval-Predictions" target="_blank" rel="noopener noreferrer" data-filter-item data-category="machine learning">
+            <figure><img src="./assets/images/loan-approval-prediction.jpg" alt="Loan approval prediction project" loading="lazy" /><span><ion-icon name="arrow-up-right-outline"></ion-icon></span></figure>
+            <div><p>Machine Learning</p><h3>Loan Approval Prediction</h3><span>Evaluates applicant information to predict loan approval outcomes, demonstrating machine-learning classification for consistent, data-informed preliminary lending decisions and risk assessment.</span></div>
+          </a>
+          <a class="project-card" href="https://github.com/Harishsemwal/REALSTATE-WEB-APPLICATON-USING-REACT-JS" target="_blank" rel="noopener noreferrer" data-filter-item data-category="web development">
+            <figure><img src="./assets/images/real-estate-web-app.jpg" alt="Real estate web application" loading="lazy" /><span><ion-icon name="arrow-up-right-outline"></ion-icon></span></figure>
+            <div><p>Web Development</p><h3>Real Estate Web Application</h3><span>React.js property browsing application with a responsive interface that helps users explore real-estate listings and review property information across devices.</span></div>
+          </a>
+          <a class="project-card" href="https://github.com/Harishsemwal/Bank-Management-System-Project" target="_blank" rel="noopener noreferrer" data-filter-item data-category="desktop application">
+            <figure><img src="./assets/images/bank-management-system.jpg" alt="Bank management system" loading="lazy" /><span><ion-icon name="arrow-up-right-outline"></ion-icon></span></figure>
+            <div><p>Desktop Application</p><h3>Bank Management System</h3><span>Java desktop banking application using Swing, AWT, and MySQL to manage customer records and support banking operations through an interface.</span></div>
+          </a>
+          <a class="project-card" href="https://github.com/Harishsemwal/WEATHER-VISUALIZER" target="_blank" rel="noopener noreferrer" data-filter-item data-category="web development">
+            <figure><img src="./assets/images/weather-visualizer.jpg" alt="Weather visualizer" loading="lazy" /><span><ion-icon name="arrow-up-right-outline"></ion-icon></span></figure>
+            <div><p>Web Development</p><h3>Weather Visualizer</h3><span>Interactive weather application built with HTML, CSS, and JavaScript, presenting weather conditions and forecasts in a visual format for users.</span></div>
+          </a>
+          <a class="project-card" href="https://github.com/Harishsemwal/Sorting-Visualizer-Application" target="_blank" rel="noopener noreferrer" data-filter-item data-category="web development">
+            <figure><img src="./assets/images/sorting-visualizer.jpg" alt="Sorting algorithm visualizer" loading="lazy" /><span><ion-icon name="arrow-up-right-outline"></ion-icon></span></figure>
+            <div><p>Web Development</p><h3>Sorting Visualizer</h3><span>Interactive sorting visualizer animates values as algorithms run, helping users observe each step and understand how sorting methods organize data.</span></div>
+          </a>
         </div>
       </article>
 
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
+      <article class="page" data-page="certifications">
+        <header class="page-header">
+          <p class="eyebrow">Learning</p>
+          <h2>Certificates</h2>
         </header>
 
-        <section class="timeline">
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">
-                Graphic Era Hill University , Dehradun
-              </h4>
-
-              <span>2021 — 2025</span>
-
-              <p class="timeline-text">
-                B.Tech in Computer Science and Engineering <BR>
-                CGPA - 8.59
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">SGRR Bhauwala Dehradun</h4>
-
-              <span>2019 — 2020</span>
-
-              <p class="timeline-text">
-                10+2 with PCM + Computer Science<BR>
-                Percentage - 72.4%
-              </p>
-            </li>
-          </ol>
-        </section>
-
-        <section class="timeline">
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Achiecements</h3>
-          </div>
-
-          <ol class="timeline-list">
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">LeetCode Contest</h4>
-
-              <span>2023</span>
-
-              <p class="timeline-text">
-                Participated in LeetCode's Weekly Contest 383, where I achieved a commendable rank of 3638 out of 25379
-                participants.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Research Paper Website Design & Development Using Advance Techology
-                Using ReactJS</h4>
-
-              <span>2023</span>
-
-              <p class="timeline-text">
-                Submitted a Research Paper on the detailed analysis of Website Design & Development Using ReactJS.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">3 Time Diciplane Award</h4>
-
-              <span>2015</span>
-
-              <p class="timeline-text">
-                I have Achived the Discipline Award thrice from Bhilangana Hydro Power Ltd., Tehri Garhwal.
-              </p>
-            </li>
-          </ol>
-        </section>
-
-        <section class="skill">
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Web development</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Machine Learning</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">DSA</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">DevOps</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%"></div>
-              </div>
-            </li>
-          </ul>
-        </section>
-        <button class="form-btn" type="submit" id="resume"
-          onclick="window.location.href='https://drive.google.com/file/d/1CFszhVEhGJ2rzrvu3_t2umzezLqmd5-C/view?usp=sharing'"
-          data-form-btn>
-          <ion-icon name="download"></ion-icon>
-          <span>Download Resume </span>
-        </button>
-
+        <div class="certificate-grid">
+          <article class="certificate-card"><img src="./assets/Certifications/HARISH CERTIFICATES (1)_page-0001.jpg" alt="Introduction to Generative AI certificate" loading="lazy" /><div><p>Google · Coursera</p><h3>Introduction to Generative AI</h3><time datetime="2023-07-30">July 30, 2023</time></div></article>
+          <article class="certificate-card"><img src="./assets/Certifications/HARISH CERTIFICATES (1)_page-0002.jpg" alt="Introduction to DevOps certificate" loading="lazy" /><div><p>Coursera</p><h3>Introduction to DevOps</h3><time datetime="2023-06-30">June 30, 2023</time></div></article>
+          <article class="certificate-card"><img src="./assets/Certifications/Udemy.jpg" alt="Web development bootcamp certificate" loading="lazy" /><div><p>Udemy</p><h3>Complete Web Development Bootcamp</h3><time datetime="2022-08-25">August 25, 2022</time></div></article>
+          <article class="certificate-card"><img src="./assets/Certifications/Hack-O-Holic_page-0001.jpg" alt="Hack-O-Holic certificate" loading="lazy" /><div><p>Graphic Era Hill University</p><h3>Hack-O-Holic</h3><time datetime="2022-11-12">November 12, 2022</time></div></article>
+          <article class="certificate-card"><img src="./assets/Certifications/Research Paper.jpg" alt="IEEE research paper certificate" loading="lazy" /><div><p>IEEE Conference</p><h3>React.js Research Publication</h3><time datetime="2023-11-23">November 23, 2023</time></div></article>
+          <article class="certificate-card"><img src="./assets/Certifications/Xiaomi Ode2Code 3.0_page-0001.jpg" alt="Xiaomi coding competition certificate" loading="lazy" /><div><p>Xiaomi</p><h3>Ode2Code 3.0</h3><time datetime="2022-04-05">April 5, 2022</time></div></article>
+        </div>
       </article>
 
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="projects">
-        <header>
-          <h2 class="h2 article-title">Projects</h2>
+      <article class="page" data-page="contact">
+        <header class="page-header">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Contact</h2>
         </header>
 
-        <section class="projects">
-          <ul class="filter-list">
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web Development</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Machine Learning</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Desktop Application</button>
-            </li>
-          </ul>
-
-          <div class="filter-select-box">
-            <button class="filter-select" data-select>
-              <div class="select-value" data-selecct-value>
-                Select category
-              </div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-            </button>
-
-            <ul class="select-list">
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Machine Learning</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Desktop Application</button>
-              </li>
-            </ul>
-          </div>
-
-          <ul class="project-list">
-            <li class="project-item active" data-filter-item data-category="machine learning">
-              <a href="https://github.com/Harishsemwal/Stock-Price-Movement-Prediction">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/stock_image.jpg" alt="finance" loading="lazy" />
-                </figure>
-
-                <h3 class="project-title">Stock Price Movement Prediction</h3>
-
-                <p class="project-category">
-                  This project employs machine learning algorithms to predict stock prices by analyzing historical data.
-                </p>
-              </a>
-            </li>
-
-            <li class="project-item active" data-filter-item data-category="machine learning">
-              <a href="https://github.com/Harishsemwal/Loan-Approval-Predictions">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Loan.jpg" alt="orizon" loading="lazy" />
-                </figure>
-
-                <h3 class="project-title">Loan Price Pridiction Using Machine Learning</h3>
-
-                <p class="project-category">
-                  This project utilizes machine learning techniques to forecast loan prices based on historical data.
-                </p>
-              </a>
-            </li>
-
-            <li class="project-item active" data-filter-item data-category="web development">
-              <a href="https://github.com/Harishsemwal/REALSTATE-WEB-APPLICATON-USING-REACT-JS">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Realestae.jpg" alt="fundo" loading="lazy" />
-                </figure>
-
-                <h3 class="project-title">Realestate Web Application Using ReactJS</h3>
-
-                <p class="project-category">
-                  Utilizing ReactJS, this project develops a dynamic real estate web application for responsive UI.
-                </p>
-              </a>
-            </li>
-
-            <li class="project-item active" data-filter-item data-category="desktop application">
-              <a href="https://github.com/Harishsemwal/Bank-Management-System-Project">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Bank.jpg" alt="brawlhalla" loading="lazy" />
-                </figure>
-
-                <h3 class="project-title">Bank Management System</h3>
-
-                <p class="project-category">
-                  A Java application utilizing Swing, AWT, and MySQL for efficient banking operations and database
-                  management.
-                </p>
-              </a>
-            </li>
-
-            <li class="project-item active" data-filter-item data-category="web development">
-              <a href="https://github.com/Harishsemwal/WEATHER-VISUALIZER">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Weather.jpg" alt="dsm." loading="lazy" />
-                </figure>
-
-                <h3 class="project-title">Weather Visualiasor Application</h3>
-
-                <p class="project-category">
-                  An interactive web application crafted with HTML, CSS, and JavaScript for dynamic weather
-                  visualization and forecasting.
-                </p>
-              </a>
-            </li>
-            <li class="project-item active" data-filter-item data-category="web development">
-              <a href="https://github.com/Harishsemwal/Sorting-Visualizer-Application">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Sort.jpg" alt="dsm." loading="lazy" />
-                </figure>
-
-                <h3 class="project-title">Sorting Visualizer Application</h3>
-
-                <p class="project-category">
-                  Utilizing HTML, CSS, JavaScript, and various sorting algorithms to create an interactive platform for
-                  visualizing and understanding the mechanics of sorting methods.
-                </p>
-              </a>
-            </li>
-          </ul>
-        </section>
-      </article>
-
-      <!--
-        - #Certifications
-      -->
-
-      <article class="blog" data-page="certifications">
-
-        <header>
-          <h2 class="h2 article-title">Certifications</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/Certifications/HARISH CERTIFICATES (1)_page-0001.jpg"
-                    alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">CourseEra</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Juky 30, 2023</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Introduction to Genrative AI</h3>
-
-                  <p class="blog-text">
-                    "Introduction to Generative AI" on Coursera offers a concise yet comprehensive exploration of
-                    generative artificial intelligence techniques. Participants dive into key concepts like Generative
-                    Adversarial Networks (GANs) and Variational Autoencoders (VAEs), mastering practical implementations
-                    using TensorFlow and PyTorch.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/Certifications/HARISH CERTIFICATES (1)_page-0002.jpg"
-                    alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">CourseEra</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">June 30, 2023</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Introduction to DevOps</h3>
-
-                  <p class="blog-text">
-                    Through rigorous study, I have gained a profound understanding of Cloud Computing and its diverse
-                    array of services. Additionally, my exploration extended to the field of DevOps, where I acquired
-                    insights into the integration of development and operations practices to streamline software
-                    delivery and enhance collaboration.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/Certifications/Udemy.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Udemy</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Aug 25,2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The Complete Web Development BootCamp</h3>
-
-                  <p class="blog-text">
-                    Learned about how to make a website responsive and how to use HTML , CSS and Javascript to make a
-                    website.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/Certifications/Hack-O-Holic_page-0001.jpg" alt="UI interactions of the week"
-                    loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Graphic Era Hill University</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-09-12">Nov 12,2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Hack-O-Holic</h3>
-
-                  <p class="blog-text">
-                    Participated in a 24 hours event and learned about various technologies and how to use them.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/Certifications/Research Paper.jpg" alt="The forgotten art of spacing"
-                    loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Graphic Era Hill University</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2023-09-23">Nov 23, 2023</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Published the research Paper on Website Design & Development Using
-                    Advance Technology Like ReactJS</h3>
-
-                  <p class="blog-text">
-                    In this research paper showcased at the 3rd International IEEE Conference. Unveiling the prowess of
-                    advanced technologies, especially ReactJS, we redefine the landscape of website design, offering a
-                    glimpse into the future of interactive and user-driven online experiences.
-                  </p>
-
-                </div>
-              </a>
-            </li>
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/Certifications/Xiaomi Ode2Code 3.0_page-0001.jpg" alt="Design digest #79"
-                    loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Xiaomi</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">April 5, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Xiaomi Ode2Code 3.0</h3>
-
-                  <p class="blog-text">
-                    As an enthusiastic participant in Xiaomi Ode2Code 3.0, I am fully immersed in the dynamic world of
-                    coding excellence. With a passion for technology and a drive for continuous improvement, I have
-                    embraced this opportunity to enhance my coding skills and engage with a vibrant community of
-                    developers.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d1422.0995076089732!2d77.91114163521435!3d30.39007066580965!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzDCsDIzJzIzLjEiTiA3N8KwNTQnNDEuOSJF!5e1!3m2!1sen!2sin!4v1707930468650!5m2!1sen!2sin"
-              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input />
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required
-                data-form-input />
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
+        <div class="contact-layout">
+          <section class="contact-copy">
+            <p class="eyebrow">Have a project?</p>
+            <h3>Let’s build something meaningful.</h3>
+            <p>I’m open to internships, collaborative projects, and opportunities to learn and contribute.</p>
+            <a href="mailto:harishsemwal581@gmail.com">harishsemwal581@gmail.com <ion-icon name="arrow-forward-outline"></ion-icon></a>
+          </section>
+
+          <form class="contact-form" data-form>
+            <label><span>Name</span><input type="text" name="name" placeholder="Your name" required /></label>
+            <label><span>Email</span><input type="email" name="email" placeholder="you@example.com" required /></label>
+            <label class="full-width"><span>Message</span><textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea></label>
+            <button class="primary-button" type="submit"><ion-icon name="paper-plane-outline"></ion-icon> Send Message</button>
           </form>
-        </section>
+        </div>
       </article>
     </div>
   </main>
 
-  <!--
-    - custom js link
-  -->
   <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </body>
-
 </html>
