@@ -225,7 +225,8 @@ ul {
 }
 
 .contact-item a,
-.contact-item address {
+.contact-item address,
+.contact-item span {
   display: block;
   font-size: 12px;
   font-style: normal;
@@ -285,7 +286,7 @@ ul {
   background: transparent;
   font-size: 12px;
   font-weight: 700;
-  transition: var(--ease);
+  transition: color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
 .nav-link:hover,
@@ -294,10 +295,19 @@ ul {
   background: rgba(124, 140, 255, 0.14);
 }
 
+.nav-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(124, 140, 255, 0.12);
+}
+
+.nav-link.active {
+  box-shadow: inset 0 0 0 1px rgba(124, 140, 255, 0.18);
+}
+
 .page {
   display: none;
   padding: 42px;
-  animation: page-in 0.35s ease;
+  animation: page-in 0.42s cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 
 .page.active {
@@ -305,8 +315,18 @@ ul {
 }
 
 @keyframes page-in {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translateY(14px) scale(0.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-link,
+  .nav-link:hover,
+  .page {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
 }
 
 .page-header {
@@ -781,6 +801,38 @@ ul {
   margin-bottom: 20px;
 }
 
+.role-list {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.role-list li {
+  position: relative;
+  padding: 9px 12px 9px 30px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.role-list li::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-two);
+  transform: translateY(-50%);
+}
+
 .contact-copy a {
   display: flex;
   align-items: center;
@@ -795,6 +847,28 @@ ul {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
+  align-content: start;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.form-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 2px;
+}
+
+.form-heading p {
+  margin: 0;
+}
+
+.form-heading > p:last-child {
+  color: var(--muted);
+  font-size: 11px;
 }
 
 .contact-form label {
@@ -803,6 +877,10 @@ ul {
   color: var(--muted);
   font-size: 11px;
   font-weight: 700;
+}
+
+.contact-form label b {
+  color: var(--accent-two);
 }
 
 .contact-form .full-width {
@@ -822,15 +900,48 @@ ul {
   transition: var(--ease);
 }
 
+.contact-form textarea {
+  min-height: 120px;
+  margin-bottom: 4px;
+}
+
 .contact-form input:focus,
 .contact-form textarea:focus {
   border-color: rgba(124, 140, 255, 0.6);
   box-shadow: 0 0 0 3px rgba(124, 140, 255, 0.08);
 }
 
+.character-count {
+  justify-self: end;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+.form-status {
+  min-height: 16px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
 .contact-form .primary-button {
-  grid-column: 1 / -1;
-  margin-left: auto;
+  width: 128px;
+  max-width: 128px;
+  height: 40px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  flex: 0 0 128px;
 }
 
 @media (max-width: 1050px) {
@@ -985,12 +1096,25 @@ ul {
   }
 
   .contact-form .full-width,
-  .contact-form .primary-button {
+  .contact-form .primary-button,
+  .form-actions {
     grid-column: 1;
   }
 
+  .form-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .form-actions {
+    align-items: flex-end;
+  }
+
   .contact-form .primary-button {
-    width: 100%;
+    width: 128px;
+    max-width: 128px;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 

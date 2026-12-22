@@ -300,15 +300,40 @@
           <section class="contact-copy">
             <p class="eyebrow">Have a project?</p>
             <h3>Let’s build something meaningful.</h3>
-            <p>I’m open to internships, collaborative projects, and opportunities to learn and contribute.</p>
+            <p>I am open to opportunities in the following roles:</p>
+            <ul class="role-list">
+              <li>Java Backend Engineer</li>
+              <li>Java Full Stack Engineer</li>
+              <li>Software Engineer II (Java)</li>
+            </ul>
             <a href="mailto:harishsemwal581@gmail.com">harishsemwal581@gmail.com <ion-icon name="arrow-forward-outline"></ion-icon></a>
           </section>
 
           <form class="contact-form" data-form>
-            <label><span>Name</span><input type="text" name="name" placeholder="Your name" required /></label>
-            <label><span>Email</span><input type="email" name="email" placeholder="you@example.com" required /></label>
-            <label class="full-width"><span>Message</span><textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea></label>
-            <button class="primary-button" type="submit"><ion-icon name="paper-plane-outline"></ion-icon> Send Message</button>
+            <div class="form-heading full-width">
+              <p class="eyebrow">Send a message</p>
+              <p>I’ll get back to you by email.</p>
+            </div>
+            <label>
+              <span>Name <b aria-hidden="true">*</b></span>
+              <input type="text" name="name" placeholder="Your name" autocomplete="name" minlength="2" maxlength="80" required />
+            </label>
+            <label>
+              <span>Email <b aria-hidden="true">*</b></span>
+              <input type="email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required />
+            </label>
+            <label class="full-width">
+              <span>Message <b aria-hidden="true">*</b></span>
+              <textarea name="message" rows="5" placeholder="Tell me about the role or project" minlength="10" maxlength="1200" required></textarea>
+              <small class="character-count" data-character-count>0 / 1200</small>
+            </label>
+            <div class="form-actions full-width">
+              <p class="form-status" data-form-status aria-live="polite"></p>
+              <button class="primary-button" type="submit">
+                <ion-icon name="paper-plane-outline"></ion-icon>
+                <span>Send Message</span>
+              </button>
+            </div>
           </form>
         </div>
       </article>
