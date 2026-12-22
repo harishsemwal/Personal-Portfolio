@@ -546,6 +546,34 @@ ul {
   line-height: 1.65;
 }
 
+.coding-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.coding-stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 8px 11px;
+  border: 1px solid rgba(124, 140, 255, 0.22);
+  border-radius: 10px;
+  background: rgba(124, 140, 255, 0.07);
+}
+
+.coding-stats strong {
+  color: var(--accent-two);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.coding-stats span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
 .timeline-place {
   color: var(--text) !important;
   margin-bottom: 3px;
